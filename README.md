@@ -10,9 +10,11 @@ Sumber editable: [Buka di draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.
 
 [Buka File Figma EduQuiz Smart Exam](https://www.figma.com/design/7oa08xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2147-4&t=xTc3QfZmzKTTJlQW-1)
 
-| Bingkai | Pratinjau |
-| :--- | :--- |
-| 01_Start_Exam | <img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/01_Start_Exam.png" alt="Mulai Ujian" width="180" /> |
-| 02_Active_Exam_Timer | <img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/02_Active_Exam_Timer.png" alt="Ujian Aktif" width="180" /> |
-| 03_Buat_Soal | <img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/03_Buat_Soal.png" alt="Buat Soal" width="180" /> |
-| 04_Analytics_Leaderboard | <img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/04_Analytics_Leaderboard.png" alt="Papan Peringkat" width="180" /> |
+## Desain UI/UX (Figma)
+
+[Buka File Figma EduQuiz Smart Exam](https://www.figma.com/design/7oa08xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2147-4&t=xTc3QfZmzKTTJlQW-1)
+
+| 01_Start_Exam | 02_Active_Exam_Timer | 03_Buat_Soal | 04_Analytics_Leaderboard |
+| :---: | :---: | :---: | :---: |
+| [<img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/01_Start_Exam.png" alt="01_Start_Exam" width="170" />](https://www.figma.com/design/7oa08xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2147-4&t=xTc3QfZmzKTTJlQW-1) | [<img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/02_Active_Exam_Timer.png" alt="02_Active_Exam_Timer" width="170" />](https://www.figma.com/design/7oa08xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=NODE_ID_FRAME_2) | [<img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/03_Buat_Soal.png" alt="03_Buat_Soal" width="170" />](https://www.figma.com/design/7oa08xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=NODE_ID_FRAME_3) | [<img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/04_Analytics_Leaderboard.png" alt="04_Analytics_Leaderboard" width="170" />](https://www.figma.com/design/7oa08xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=NODE_ID_FRAME_4) |
+| [Edit di Figma](https://www.figma.com/design/7oa08xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2147-4&t=xTc3QfZmzKTTJlQW-1) | [Edit di Figma](https://www.figma.com/design/7oa08xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=NODE_ID_FRAME_2) | [Edit di Figma](https://www.figma.com/design/7oa08xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=NODE_ID_FRAME_3) | [Edit di Figma](https://www.figma.com/design/7oa08xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=NODE_ID_FRAME_4) |
