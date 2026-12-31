@@ -12,7 +12,7 @@ Sumber editable: [Buka di draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.
 
 | Bingkai | Pratinjau |
 | :--- | :--- |
-| 01_Start_Exam | ![Mulai Ujian](https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/01_Start_Exam.png) |
-| 02_Active_Exam_Timer | ![Ujian Aktif](https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/02_Active_Exam_Timer.png) |
-| 03_Buat_Soal | ![Buat Soal](https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/03_Buat_Soal.png) |
-| 04_Analytics_Leaderboard | ![Papan Peringkat](https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/04_Analytics_Leaderboard.png) |
+| 01_Start_Exam | <img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/01_Start_Exam.png" alt="Mulai Ujian" width="240" /> |
+| 02_Active_Exam_Timer | <img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/02_Active_Exam_Timer.png" alt="Ujian Aktif" width="240" /> |
+| 03_Buat_Soal | <img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/03_Buat_Soal.png" alt="Buat Soal" width="240" /> |
+| 04_Analytics_Leaderboard | <img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/diagrams/04_Analytics_Leaderboard.png" alt="Papan Peringkat" width="240" /> |
