@@ -19,7 +19,7 @@ Sumber editable: [Buka di draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.
 
 [Buka File Figma EduQuiz Smart Exam](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1)
 
-| 01_Mulai_Ujian | 02_Active_Exam_Timer | 03_Buat_Soal | 04_Papan_Peringkat_Analitik |
+| 01_Mulai_Ujian |02_Timer_Ujian_Aktif | 03_Buat_Soal | 04_Papan_Peringkat_Analitik |
 | :---: | :---: | :---: | :---: |
 | [<img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/docs/diagrams/01_Start_Exam.png" alt="01_Mulai_Ujian" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) | [<img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/docs/diagrams/02_Active_Exam_Timer.png" alt="02_Active_Exam_Timer" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) | [<img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/docs/diagrams/03_Buat_Soal.png" alt="03_Buat_Soal" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) | [<img src="https://raw.githubusercontent.com/DarintoBintang/eduquiz-smart-exam/main/docs/diagrams/04_Analytics_Leaderboard.png" alt="04_Papan_Peringkat_Analitik" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) |
 
