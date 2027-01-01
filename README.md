@@ -26,7 +26,7 @@ Sumber editable: [Buka di draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.
 ## Rincian Fitur & Implementasi (Kotlin + XML)
 
 - **01_Mulai_Ujian:** Validasi nama dan NIM di layar XML, navigasi ke sesi ujian atau menu pembuatan soal.
-- **02_Active_Exam_Timer:** Tampilan soal pilihan ganda di XML, timer hitung mundur di Kotlin, navigasi antar-soal, dan submit otomatis/manual.
+- **02_Timer_Ujian_Aktif:** Tampilan soal pilihan ganda di XML, timer hitung mundur di Kotlin, navigasi antar-soal, dan submit otomatis/manual.
 - **03_Buat_Soal:** Form input pertanyaan, opsi jawaban, dan kunci jawaban yang disimpan ke `SoalEntity` via Room v2.
 - **04_Papan_Peringkat_Analitik:** Perhitungan skor, penyimpanan riwayat ke `HasilUjianEntity`, serta rekap peringkat dan rata-rata nilai.
 
@@ -42,10 +42,10 @@ Sumber editable: [Buka di draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.
 
 | Aspek | Room v2 (Dipakai) | SharedPreferences | REST API / Cloud |
 | :--- | :--- | :--- | :--- |
-| **Bentuk Data** | Tabel terstruktur (SQLite) | Pasangan kunci-nilai sederhana | JSON via jaringan |
-| **Kecocokan di EduQuiz** | Sangat cocok untuk bank soal & riwayat nilai | Kurang ideal untuk banyak record soal | Memerlukan server & koneksi aktif |
-| **Mode Offline** | Native / langsung | Native / langsung | Butuh cache tambahan |
-| **Kueri & Urutan** | Mendukung SQL (`ORDER BY`, filter) | Terbatas | Bergantung endpoint |
+| Bentuk Data | Tabel terstruktur (SQLite) | Pasangan kunci-nilai sederhana | JSON via jaringan |
+| Kecocokan di EduQuiz | Sangat cocok untuk bank soal & riwayat nilai | Kurang ideal untuk banyak record soal | Memerlukan server & koneksi aktif |
+| Mode Offline | Native / langsung | Native / langsung | Butuh cache tambahan |
+| Kueri & Urutan | Mendukung SQL (`ORDER BY`, filter) | Terbatas | Bergantung endpoint |
 
 ## Cara Menjalankan & Demo
 
@@ -53,3 +53,5 @@ Sumber editable: [Buka di draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.
 2. Buka di **Android Studio**, tunggu sinkronisasi Gradle selesai.
 3. Pastikan data uji awal tersedia, lalu jalankan ke emulator atau perangkat Android (atau pasang APK demo yang disiapkan).
 4. Matikan fitur terjemahan otomatis browser saat membuka `README.md` di proyektor agar istilah teknis tidak berubah.
+
+- **Video uji aplikasi:** [Unduh / lihat rekaman](docs/videos/video_uji_aplikasi.mp4)
