@@ -1,0 +1,108 @@
+<mxfile host="app.diagrams.net" agent="Gemini">
+  <diagram id="eduquiz-logic-flow" name="EduQuiz Flowchart">
+    <mxGraphModel dx="1511" dy="886" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;sketch=1;curveFitting=1;jiggle=2;" value="Flowchart Logika - EduQuiz Smart Exam (Room v2)" vertex="1">
+          <mxGeometry height="40" width="760" x="40" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#eef2ff;strokeColor=#4f46e5;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;fontStyle=1;" value="Mulai Aplikasi" vertex="1">
+          <mxGeometry height="55" width="160" x="60" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="identitas" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" value="Input Nama &amp; NIM&#xa;(Frame 1: Start)" vertex="1">
+          <mxGeometry height="60" width="190" x="270" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="cabang" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef9c3;strokeColor=#ca8a04;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;fontStyle=1;" value="Pilih Aksi?" vertex="1">
+          <mxGeometry height="100" width="140" x="520" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="buat_soal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" value="Buat Soal&#xa;(Pertanyaan, Opsi A-D, Kunci)" vertex="1">
+          <mxGeometry height="65" width="180" x="500" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="LZFFGDQFMZKitPQpzBJr-1" edge="1" parent="1" source="simpan_soal" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#330000;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="hitung_skor" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LZFFGDQFMZKitPQpzBJr-2" edge="1" parent="1" source="simpan_soal" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#330000;strokeWidth=2.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=classic;endFill=1;endSize=7;libavoidLanes=1;flowAnimation=0;flowAnimationDirection=reverse;sketch=1;curveFitting=1;jiggle=2;" target="leaderboard" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="450" />
+              <mxPoint x="840" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LZFFGDQFMZKitPQpzBJr-7" edge="1" parent="1" source="simpan_soal" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidLanes=1;" target="ujian" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="simpan_soal" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#ecfdf5;strokeColor=#059669;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" value="Simpan ke Room DB&#xa;(Tabel SoalEntity)" vertex="1">
+          <mxGeometry height="80" width="180" x="750" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="ujian" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" value="Mulai Ujian &amp; Timer&#xa;(Frame 2: Soal + Navigasi)" vertex="1">
+          <mxGeometry height="60" width="200" x="740" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="cek_waktu" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef9c3;strokeColor=#ca8a04;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" value="Kumpulkan /&#xa;Waktu Habis?" vertex="1">
+          <mxGeometry height="100" width="145" x="1000" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="hitung_skor" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#ecfdf5;strokeColor=#059669;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" value="Hitung Skor &amp; Simpan&#xa;(HasilUjianEntity + NIM)" vertex="1">
+          <mxGeometry height="80" width="180" x="982" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="leaderboard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2ff;strokeColor=#4f46e5;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;fontStyle=1;" value="Tampilkan Leaderboard&#xa;(Frame 4: Peringkat &amp; Rata-rata)" vertex="1">
+          <mxGeometry height="65" width="220" x="735" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="selesai" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#f1f5f9;strokeColor=#475569;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;fontStyle=1;" value="Selesai" vertex="1">
+          <mxGeometry height="55" width="150" x="495" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;endArrow=classic;endFill=1;" target="identitas">
+          <mxGeometry relative="1" x="-0.0095" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="identitas" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" target="cabang">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="cabang" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ujian" value="Mulai Ujian">
+          <mxGeometry relative="1" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="674" y="80" as="sourcePoint" />
+            <mxPoint x="753.9999999999998" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="cabang" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" target="buat_soal" value="Buat Soal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="buat_soal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" target="simpan_soal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" value="Kembali">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="840" y="256" as="sourcePoint" />
+            <mxPoint x="840" y="156" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;">
+          <mxGeometry relative="1" x="0.4805" as="geometry">
+            <Array as="points">
+              <mxPoint x="940" y="160" />
+              <mxPoint x="940" y="160" />
+            </Array>
+            <mxPoint x="958" y="160" as="sourcePoint" />
+            <mxPoint x="999" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" value="Belum">
+          <mxGeometry relative="1" x="0.1127" as="geometry">
+            <Array as="points">
+              <mxPoint x="1072.5" y="34" />
+              <mxPoint x="840" y="34" />
+            </Array>
+            <mxPoint x="1072.5" y="98" as="sourcePoint" />
+            <mxPoint x="839.9999999999998" y="79" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="cek_waktu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" target="hitung_skor" value="Ya">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="leaderboard" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;sketch=1;curveFitting=1;jiggle=2;" target="selesai">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
