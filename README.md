@@ -47,7 +47,7 @@ Sumber editable: [Buka di draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.
 | **Mode Offline** | Native / langsung | Native / langsung | Butuh cache tambahan |
 | **Kueri & Urutan** | Mendukung SQL (`ORDER BY`, filter) | Terbatas | Bergantung endpoint |
 
-## Cara Menjalankan & Demo ke Dosen
+## Cara Menjalankan & Demo
 
 1. Clone repositori: `git clone https://github.com/DarintoBintang/eduquiz-smart-exam.git`
 2. Buka di **Android Studio**, tunggu sinkronisasi Gradle selesai.
