@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="eq_bg_page">#F8FAFC</color>
+    <color name="eq_surface">#FFFFFF</color>
+    <color name="eq_border">#CBD5E1</color>
+    <color name="eq_divider">#E2E8F0</color>
+
+    <color name="eq_purple">#4F46E5</color>
+    <color name="eq_purple_dark">#3730A3</color>
+    <color name="eq_purple_soft">#EEF2FF</color>
+    <color name="eq_purple_border">#6366F1</color>
+
+    <color name="eq_text_primary">#0F172A</color>
+    <color name="eq_text_secondary">#64748B</color>
+
+    <color name="eq_green_bg">#DCFCE7</color>
+    <color name="eq_green_text">#15803D</color>
+    <color name="eq_amber_bg">#FEF3C7</color>
+    <color name="eq_amber_text">#B45309</color>
+
+    <!-- Latar belakang adaptive icon -->
+    <color name="ic_launcher_background">@color/eq_purple</color>
+</resources>

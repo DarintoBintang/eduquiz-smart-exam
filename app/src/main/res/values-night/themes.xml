@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.EduQuizSmartExam" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorOutline">@color/eq_border</item>
+        <item name="android:statusBarColor">@color/eq_bg_page</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/eq_bg_page</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
