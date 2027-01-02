@@ -72,7 +72,7 @@ EduQuizSmartExam/
 
 - **Video uji aplikasi:** [Unduh / lihat rekaman](docs/videos/video_uji_aplikasi.mp4)
 
-## Unduh & Instalasi APK (Pengujian Dosen)
+## Unduh & Instalasi APK
 
 - **File APK:** Unduh berkas `.apk` terbaru di halaman [GitHub Releases](https://github.com/DarintoBintang/eduquiz-smart-exam/releases).
 - **Persyaratan Perangkat:** Android (sesuaikan dengan `minSdk` di `app/build.gradle.kts`), mode *offline* didukung penuh.
