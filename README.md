@@ -1,7 +1,18 @@
 # EduQuiz Smart Exam (`eduquiz-smart-exam`)
 
-Aplikasi Android kuis dan ujian pintar berbasis **Kotlin**, **XML Layout**, dan **Room v2** — Tugas Kelompok 4 (Darinto, Neswa, Zahra). Dirancang untuk mendukung input identitas peserta, sesi ujian ber-timer, pengelolaan bank soal, serta analitik/leaderboard secara lokal.
+Aplikasi Android kuis dan ujian pintar berbasis **Kotlin**, **XML layout**, dan **Room v2**, dirancang untuk mendukung input identitas peserta, sesi ujian ber-timer, pengelolaan bank soal, serta rekap analitik.
 
+## Identitas Kelompok
+- **Kelompok:** Kelompok 4
+- **Anggota:** Darinto, Neswa, Zahra
+- **Aplikasi:** EduQuiz Smart Exam (Kotlin, XML, Android Room v2)
+
+## Pembagian Tugas Singkat
+| Anggota | Fokus Kontribusi |
+| :--- | :--- |
+| Darinto | Integrasi proyek, alur Room/Kotlin, dokumentasi & repositori |
+| Neswa | Desain UI/UX Figma, aset frame & konsistensi tampilan |
+| Zahra | Penyusunan alur logika/flowchart, pengujian fitur & validasi demo |
 ## Teknologi & Komponen Utama
 
 - **Bahasa & UI:** Kotlin dengan tata letak **XML** (`ConstraintLayout` / `LinearLayout` / `RecyclerView` di `res/layout/`).
@@ -20,21 +31,28 @@ Sumber editable: [Buka di draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.
 [Buka File Figma EduQuiz Smart Exam](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1)
 | 01_Mulai_Ujian | 02_Active_Exam_Timer | 03_Buat_Soal | 04_Papan_Peringkat_Analitik |
 | :---: | :---: | :---: | :---: |
-| [<img src="docs/diagrams/01_Mulai_Ujian.png" alt="01_Mulai_Ujian" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) | [<img src="docs/diagrams/02_Active_Exam_Timer.png" alt="02_Active_Exam_Timer" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) | [<img src="docs/diagrams/03_Buat_Soal.png" alt="03_Buat_Soal" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) | [<img src="docs/diagrams/04_Papan_Peringkat_Analitik.png" alt="04_Papan_Peringkat_Analitik" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) |
-
+|[<img src="docs/diagrams/01_Mulai_Ujian.png" alt="01_Mulai_Ujian" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) | [<img src="docs/diagrams/02_Active_Exam_Timer.png" alt="02_Active_Exam_Timer" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) | [<img src="docs/diagrams/03_Buat_Soal.png" alt="03_Buat_Soal" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1)|[<img src="docs/diagrams/04_Papan_Peringkat_Analitik.png" alt="04_Papan_Peringkat_Analitik" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) |
 ## Rincian Fitur & Implementasi (Kotlin + XML)
 
 - **01_Mulai_Ujian:** Validasi nama dan NIM di layar XML, navigasi ke sesi ujian atau menu pembuatan soal.
 - **02_Active_Exam_Timer:** Tampilan soal pilihan ganda di XML, timer hitung mundur di Kotlin, navigasi antar-soal, dan submit otomatis/manual.
 - **03_Buat_Soal:** Form input pertanyaan, opsi jawaban, dan kunci jawaban yang disimpan ke `SoalEntity` via Room v2.
 - **04_Papan_Peringkat_Analitik:** Perhitungan skor, penyimpanan riwayat ke `HasilUjianEntity`, serta rekap peringkat dan rata-rata nilai.
-## Struktur Proyek & Konfigurasi Gradle
 
-- `app/src/main/java/com/kelompok4/eduquiz/` — Activity/Fragment, Adapter, Entity Room (`SoalEntity`, `HasilUjianEntity`), DAO, dan Database.
-- `app/src/main/res/layout/` — Berkas XML antarmuka tiap layar dan item daftar.
-- `build.gradle.kts` / `app/build.gradle.kts` — Dependensi AndroidX, Material XML, dan Room.
-- `docs/diagrams/` — Aset flowchart (`.drawio` & `.png`) dan 4 PNG frame UI/UX.
-- `dokumentasi-apk/` — Catatan rilis APK demo dan bukti pengujian instalasi (lokal / tahap finalisasi bila belum di-push).
+## Struktur Proyek
+```text
+EduQuizSmartExam/
+├── app/
+│   └── src/main/
+│       ├── java/com/kelompok4/eduquiz/   # Activity, Fragment, Adapter, Entity, DAO, Database
+│       └── res/layout/                   # Layout XML tiap layar & item daftar
+├── docs/
+│   ├── diagrams/                         # Flowchart (.drawio & .png) + 4 PNG frame UI/UX
+│   └── videos/                           # Rekaman uji aplikasi (video_uji_aplikasi.mp4)
+├── build.gradle.kts
+├── settings.gradle.kts
+└── README.md
+```
 
 ## Tabel Perbandingan Pendekatan Penyimpanan & UI
 
