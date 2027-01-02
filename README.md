@@ -22,7 +22,6 @@ Sumber editable: [Buka di draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.
 | 01_Mulai_Ujian | 02_Active_Exam_Timer | 03_Buat_Soal | 04_Papan_Peringkat_Analitik |
 | :---: | :---: | :---: | :---: |
 | [<img src="dokumen/diagram/diagrams/01_Mulai_Ujian.png" alt="01_Mulai_Ujian" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) | [<img src="dokumen/diagram/diagrams/02_Active_Exam_Timer.png" alt="02_Active_Exam_Timer" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) | [<img src="dokumen/diagram/diagrams/03_Buat_Soal.png" alt="03_Buat_Soal" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) | [<img src="dokumen/diagram/diagrams/04_Papan_Peringkat_Analitik.png" alt="04_Papan_Peringkat_Analitik" width="160" />](https://www.figma.com/design/7oaO8xyjCmef1uTLk4y465/EduQuiz-Smart-Exam---UI-UX.?node-id=2145-7&t=8rAMhSzXzfj3aEV5-1) |
-
 ## Rincian Fitur & Implementasi (Kotlin + XML)
 
 - **01_Mulai_Ujian:** Validasi nama dan NIM di layar XML, navigasi ke sesi ujian atau menu pembuatan soal.
