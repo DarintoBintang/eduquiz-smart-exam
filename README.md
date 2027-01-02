@@ -74,12 +74,12 @@ EduQuizSmartExam/
 
 ## Unduh & Instalasi APK
 
-- **File APK:**  Unduh berkas `.apk` terbaru di halaman [GitHub Releases](https://github.com/DarintoBintang/eduquiz-smart-exam/releases).
+- **File APK:** Unduh berkas `.apk` terbaru di halaman [GitHub Releases](https://github.com/DarintoBintang/eduquiz-smart-exam/releases).
 - **Persyaratan Perangkat:** Android (sesuaikan dengan `minSdk` di `app/build.gradle.kts`), mode *offline* didukung penuh.
 - **Langkah Instalasi:**
-  1. Buka tautan *Releases* di browser HP Android, lalu unduh file `.apk`.
-  2. Jika muncul peringatan keamanan, aktifkan izin **Install unknown apps** untuk browser/pengelola berkas yang digunakan, lalu lanjutkan instalasi.
-  3. Buka **EduQuiz Smart Exam** dan ikuti alur uji di bawah.
+    1. Buka tautan *Releases* di browser HP Android, lalu unduh file `.apk`.
+    2. Jika muncul peringatan keamanan, aktifkan izin **Install unknown apps** untuk browser/pengelola berkas yang digunakan, lalu lanjutkan instalasi.
+    3. Buka **EduQuiz Smart Exam** dan ikuti alur uji di bawah.
 
 ### Alur Uji Singkat untuk Pemeriksaan
 1. **Mulai Ujian:** Masukkan nama dan NIM, pastikan validasi berjalan.
