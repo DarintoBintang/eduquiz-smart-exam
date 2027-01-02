@@ -71,3 +71,18 @@ EduQuizSmartExam/
 4. Matikan fitur terjemahan otomatis browser saat membuka `README.md` di proyektor agar istilah teknis tidak berubah.
 
 - **Video uji aplikasi:** [Unduh / lihat rekaman](docs/videos/video_uji_aplikasi.mp4)
+
+## Unduh & Instalasi APK (Pengujian Dosen)
+
+- **File APK:** Unduh berkas `.apk` terbaru di halaman [GitHub Releases](https://github.com/DarintoBintang/eduquiz-smart-exam/releases).
+- **Persyaratan Perangkat:** Android (sesuaikan dengan `minSdk` di `app/build.gradle.kts`), mode *offline* didukung penuh.
+- **Langkah Instalasi:**
+  1. Buka tautan *Releases* di browser HP Android, lalu unduh file `.apk`.
+  2. Jika muncul peringatan keamanan, aktifkan izin **Install unknown apps** untuk browser/pengelola berkas yang digunakan, lalu lanjutkan instalasi.
+  3. Buka **EduQuiz Smart Exam** dan ikuti alur uji di bawah.
+
+### Alur Uji Singkat untuk Pemeriksaan
+1. **Mulai Ujian:** Masukkan nama dan NIM, pastikan validasi berjalan.
+2. **Buat Soal (`SoalEntity`):** Tambahkan minimal 1 soal uji beserta kunci jawaban.
+3. **Sesi Ujian & Timer:** Kerjakan soal, uji navigasi antar-soal, lalu *submit*.
+4. **Papan Peringkat & Analitik (`HasilUjianEntity`):** Pastikan skor tercatat; *force close* lalu buka ulang aplikasi untuk memverifikasi persistensi SQLite/Room v2.
